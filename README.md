@@ -1,3 +1,4 @@
+<img width="540" height="304" alt="1000009036" src="https://github.com/user-attachments/assets/11bff46e-12b4-405b-a4e2-c772913b0376" />
 Hi everyone! Let me introduce myself a bit.
 Well, for starters—my name is Kayon3e! You can call me "Nene" or "N3e"—either works!
 I play *Pony Town* and *Roblox*.
