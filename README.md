@@ -1,4 +1,4 @@
-<img width="540" height="304" alt="1000009036" src="https://github.com/user-attachments/assets/11bff46e-12b4-405b-a4e2-c772913b0376" />
+
 Hi everyone! Let me introduce myself a bit.
 Well, for starters—my name is Kayon3e! You can call me "Nene" or "N3e"—either works!
 I play *Pony Town* and *Roblox*.
@@ -13,4 +13,5 @@ I really dislike it when people copy my skins or take screenshots of them to pos
 If you’d like to use some ideas from my skins, please send me a private message first.
 That’s all—thanks for reading!ֺּׅ
 
-<img width="471" height="424" alt="images (11)" src="https://github.com/user-attachments/assets/c7b5eddb-7dae-46ff-aa18-b864e43d3b47" />
+<img width="471" height="424" alt="images (11)" src="https://github.com/user-attachments/assets/c7b5eddb-7dae-46ff-aa18-b864e43d3b47" /><img width="540" height="304" alt="1000009036" src="https://github.com/user-attachments/assets/cf4b6467-3118-4bd7-a688-8171726c00a4" />
+
