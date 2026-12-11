@@ -114,6 +114,8 @@ not my art
  𝘭𝘰𝘷𝘦 𝘺𝘢𝘭𝘭!!!!!!!
 
 (˵◝ ⩊  ◜˵マ
+
+
    <img width="220" height="220" alt="lifesteal-spokeishere" src="https://github.com/user-attachments/assets/768faf2b-f917-410d-8791-2f946da63e7c" />
 
 
