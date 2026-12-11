@@ -14,7 +14,8 @@
 
                          ⡞⠳⣄⣀⣠⠞⢷ ֹ۪
 
-     <img width="150" height="150" alt="df177e3b2d1d3280c92d5511f6fe4e5d" src="https://github.com/user-attachments/assets/30743efa-e127-4268-8ed0-          5389158e20af" />
+              <img width="498" height="498" alt="df177e3b2d1d3280c92d5511f6fe4e5d" src="https://github.com/user-attachments/assets/0a335fcf-96e3-43e2-a9c7-05e209eaed93" />
+
 
                  ﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌
 
@@ -72,13 +73,38 @@
                  ʙᴏᴜɴᴅᴀʀʏ ʙʀᴇᴀᴋɪɴɢ , 2ꜰᴇᴅᴏʀᴀꜱ , ꜰʀᴜɪᴛᴄᴀᴋᴇ , ᴀʟʟ ᴇʟʟɪ
 
 
-          ﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌
-<img width="224" height="225" alt="b438ec5e46ad63e8c8acd86e26fd784b" src="https://github.com/user-attachments/assets/4fea38cf-3bf2-4f1c-832f-373d86056955" />
+          ﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌
+
+
+               <img width="735" height="519" alt="d5bf7d2345f86ee9176ea49abe7e0171" src="https://github.com/user-attachments/assets/d57ba2dc-400f-4374-85f6-ea2503e11fe7" />
+
+               
+not my art
+
+
+                      𝙍𝙚𝙢𝙚𝙢𝙗𝙚𝙧—𝙙𝙤𝙣'𝙩 𝙘𝙤𝙥𝙮 𝙢𝙮 𝙨𝙠𝙞𝙣.
+
+  
+   𝘗𝘭𝘦𝘢𝘴𝘦 𝘥𝘰𝘯’𝘵 𝘤𝘰𝘱𝘺 𝘮𝘺 𝘴𝘬𝘪𝘯𝘴.𝘐 𝘳𝘦𝘢𝘭𝘭𝘺 𝘥𝘪𝘴𝘭𝘪𝘬𝘦 𝘵𝘩𝘢𝘵. 𝘐𝘧 𝘺𝘰𝘶’𝘥 𝘭𝘪𝘬𝘦 𝘵𝘰 𝘶𝘴𝘦 𝘮𝘪𝘯𝘦 𝘢𝘴 𝘪𝘯𝘴𝘱𝘪𝘳𝘢𝘵𝘪𝘰𝘯, 𝘱𝘭𝘦𝘢𝘴𝘦 𝘴𝘦𝘯𝘥 𝘮𝘦 𝘢 𝘸𝘩𝘪𝘴𝘱𝘦𝘳 𝘧𝘪𝘳𝘴𝘵. 
+                       𝘛𝘩𝘪𝘴 𝘢𝘭𝘴𝘰 𝘢𝘱𝘱𝘭𝘪𝘦𝘴 𝘵𝘰 𝘮𝘺 𝘴𝘵𝘺𝘭𝘦𝘴 𝘢𝘯𝘥 𝘤𝘰𝘭𝘰𝘳 𝘱𝘢𝘭𝘦𝘵𝘵𝘦𝘴!
+
+                     𝙘.𝙝 𝙖𝙣𝙙 𝙨-𝙖𝙛𝙠 ( 𝙨-𝙖𝙩𝙖 𝙤𝙧 𝙬𝙝𝙞𝙨𝙥𝙚𝙧 𝙩𝙤 𝙩𝙖𝙡𝙠 )
+
+                     
+         𝘠𝘰𝘶 𝘤𝘢𝘯 𝘤𝘩𝘢𝘵 𝘢𝘯𝘥 𝘵𝘢𝘭𝘬 𝘸𝘪𝘵𝘩 𝘮𝘦, 𝘣𝘶𝘵 𝘐’𝘮 𝘰𝘧𝘵𝘦𝘯 𝘈𝘍𝘒 𝘢𝘯𝘥 𝘮𝘪𝘨𝘩𝘵 𝘦𝘯𝘥 𝘶𝘱 𝘪𝘨𝘯𝘰𝘳𝘪𝘯𝘨 𝘺𝘰𝘶—𝘐 𝘢𝘱𝘰𝘭𝘰𝘨𝘪𝘻𝘦 𝘧𝘰𝘳 𝘵𝘩𝘢𝘵.
+
+
+         
+
+                  𝐓𝐡𝐚𝐧𝐤𝐬 𝐟𝐨𝐫 𝐫𝐞𝐚𝐝𝐢𝐧𝐠, 𝐚𝐧𝐝 𝐡𝐚𝐯𝐞 𝐚 𝐠𝐫𝐞𝐚𝐭 𝐝𝐚𝐲, 𝐞𝐯𝐞𝐫𝐲𝐨𝐧𝐞!
+
+                                𝘭𝘰𝘷𝘦 𝘺𝘢𝘭𝘭!!!!!!!
+
+                                <img width="220" height="220" alt="lifesteal-spokeishere" src="https://github.com/user-attachments/assets/768faf2b-f917-410d-8791-2f946da63e7c" />
 
 
 
 
 
-𝙣𝙤𝙩𝙥
 
  
