@@ -23,7 +23,7 @@
 
  ⊹₊˚‧︵‿₊୨ᰔ୧₊‿︵‧˚₊⊹⊹₊˚‧︵‿₊୨ᰔ୧₊‿︵‧˚₊⊹⊹₊˚‧︵‿₊୨ᰔ୧₊‿︵‧˚₊⊹⊹₊˚‧︵‿₊୨ᰔ୧₊‿
  
- <img width="498" height="498" alt="df177e3b2d1d3280c92d5511f6fe4e5d" src="https://github.com/user-attachments/assets/49951463-5897-4819-80bb-6b3aa3cd8169" />
+ <img width="198" height="198" alt="df177e3b2d1d3280c92d5511f6fe4e5d" src="https://github.com/user-attachments/assets/49951463-5897-4819-80bb-6b3aa3cd8169" />
 
   ﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌
 
