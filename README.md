@@ -116,6 +116,8 @@ not my art
 (˵◝ ⩊  ◜˵マ
 
 
+flw my git pls🤧
+
    <img width="220" height="220" alt="lifesteal-spokeishere" src="https://github.com/user-attachments/assets/768faf2b-f917-410d-8791-2f946da63e7c" />
 
 
