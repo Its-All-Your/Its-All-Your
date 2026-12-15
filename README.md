@@ -80,11 +80,11 @@
   𝘤𝘭𝘰𝘯𝘦𝘴𝘩𝘪𝘱 , 7𝘯7𝘥𝘶𝘦𝘥 , 𝘪𝘤𝘩𝘢𝘯𝘤𝘦 , 𝘧𝘰𝘻𝘦𝘯𝘤𝘰𝘭𝘢 , 𝘴𝘩𝘦𝘭𝘭𝘷𝘪𝘴𝘪𝘰𝘯 , 𝘮𝘰𝘰𝘯𝘣𝘦𝘳𝘳𝘺 ,..
 
 
-𝙣𝙤𝙩𝙥˚. ᵎᵎ
+
+𝙗𝙤𝙪𝙣𝙙𝙖𝙧𝙮 𝙗𝙧𝙚𝙖𝙠𝙚𝙧𝙨 𝘿𝙉𝙄 ( 𝙇𝙄𝙎𝙏𝙀𝙉 2 𝙈𝙀 𝙋𝙇𝙎 )
 
 
-ʙᴏᴜɴᴅᴀʀʏ ʙʀᴇᴀᴋɪɴɢ , 2ꜰᴇᴅᴏʀᴀꜱ , ꜰʀᴜɪᴛᴄᴀᴋᴇ , ᴀʟʟ ᴇʟʟɪ
-
+Hey everyone, I honestly really dislike "boundary-breaking." Most content creators(I’m not sure how else to put it) don’t want themselves to be "shipped" with other characters (like Eggbu, for example). Since they’ve made it clear they aren’t comfortable with that, if you’re someone who ignores these boundaries, please stay away from me. I’m not interested in interacting with people who disregard boundaries...
 
   ﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌
 
