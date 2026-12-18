@@ -15,13 +15,13 @@
 
        𖹭.ᐟ  ᴏᴛᴘ-ᴄʟᴏɴᴇꜱʜɪᴘ
 
-                                                                       ᴅɴɪ-ʙᴏᴜɴᴅᴀʀʏ ʙʀᴇᴀᴋɪɴɢ⊹ ࣪ ˖ ໒꒱
+                                                                    ᴅɴɪ-ʙᴏᴜɴᴅᴀʀʏ ʙʀᴇᴀᴋɪɴɢ⊹ ࣪ ˖ ໒
 
 
 
 ʙɪʀᴛʜᴅᴀʏ-17/3/2005                
 ⊹ ࣪ ˖ ໒꒱
-                                                     ᴄ.ʜ ꜱ-ᴀꜰᴋ ꜱɪɢɴ ᴀᴛᴀ ᴏʀ ᴅᴇᴄᴏᴍʏᴛʀᴇᴇꜱ⊹ ࣪ ˖ ໒꒱
+                                                                               ᴄ.ʜ ꜱ-ᴀꜰᴋ ꜱɪɢɴ ᴀᴛᴀ ᴏʀ ᴅᴇᴄᴏᴍʏᴛʀᴇᴇꜱ⊹ ࣪ ˖ ໒꒱
 
 
 
@@ -32,5 +32,3 @@
  <img width="880" height="93" alt="tumblr_c4cee51a2758e2b5bf6dae3780bfa1f9_d1b7e582_400" src="https://github.com/user-attachments/assets/8b1353f8-3322-4011-97fe-b5f2bea8ded3" /><br>
  <div align="center"><br>
 <img width="220" height="220" alt="lifesteal-spokeishere (1)" src="https://github.com/user-attachments/assets/3786894c-a3ac-40fd-91cc-815bdceab4d8" /><br>
-
-
