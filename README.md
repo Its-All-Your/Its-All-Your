@@ -24,7 +24,7 @@
                                                                                ᴄ.ʜ ꜱ-ᴀꜰᴋ ꜱɪɢɴ ᴀᴛᴀ ᴏʀ ᴅᴇᴄᴏᴍʏᴛʀᴇᴇꜱ⊹ ࣪ ˖ ໒꒱
 
 
-
+<div align="center">
 <img width="300" height="40" alt="blinkiesCafe-Yz (1)" src="https://github.com/user-attachments/assets/1ba3d68c-6664-4c1d-8abe-60a2d141bc65" /><br>
 <img width="890" height="213" alt="lace-coquette" src="https://github.com/user-attachments/assets/30f66d64-7ace-4c73-9a0e-b9e2e6df8d40" /><br>
  <img width="890" height="213" alt="гифтоматмб-divider" src="https://github.com/user-attachments/assets/a5321e13-efb0-47d8-b79a-4296fcb2d0fe" /><br>
