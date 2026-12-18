@@ -9,7 +9,7 @@
 
 
 <img width="1280" height="50" alt="tumblr_6f8dbc2cb6435a742ed2ca1ccc89594f_a53dd59d_1280" src="https://github.com/user-attachments/assets/f8599820-df65-4c82-8e5a-2e4333d04355" />
-
+<img width="880" height="233" alt="tumblr_c4cee51a2758e2b5bf6dae3780bfa1f9_d1b7e582_400" src="https://github.com/user-attachments/assets/8b1353f8-3322-4011-97fe-b5f2bea8ded3" />
 <div align="center">
 ﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌⊹ ࣪ ˖ ໒꒱
  <h1>𝐀𝐁𝐓 𝐌𝐄 !!⊹ ࣪ ˖ ໒꒱ </h1>
