@@ -1,4 +1,48 @@
 
+# -hi
 
+<img width="890" height="213" alt="гифтоматмб-divider" src="https://github.com/user-attachments/assets/a5321e13-efb0-47d8-b79a-4296fcb2d0fe" />
+
+
+
+<img width="890" height="213" alt="lace-coquette" src="https://github.com/user-attachments/assets/30f66d64-7ace-4c73-9a0e-b9e2e6df8d40" />
+
+
+<img width="890" height="233" alt="tumblr_3ddc85a43d69a583872d79c71ef36272_3f6bc19c_400" src="https://github.com/user-attachments/assets/e2dc4e95-53c8-431c-a9b4-e886b2fdef66" />
+
+<img width="890" height="800" alt="Khong_Co_Tieu_e207_20261217222905" src="https://github.com/user-attachments/assets/c63788ad-a113-4f35-b9c1-3f96fb66a98c" />
+
+
+
+<img width="890" height="213" alt="lace-coquette" src="https://github.com/user-attachments/assets/30f66d64-7ace-4c73-9a0e-b9e2e6df8d40" />
+
+
+<img width="1280" height="50" alt="tumblr_6f8dbc2cb6435a742ed2ca1ccc89594f_a53dd59d_1280" src="https://github.com/user-attachments/assets/f8599820-df65-4c82-8e5a-2e4333d04355" />
+
+<div align="center">
+﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌
+ <h1>𝐀𝐁𝐓 𝐌𝐄 !! </h1>
+<pre align="left">
+ᴛʜᴇʏ/ᴛʜᴇᴍ   
+ 
+                                                                                                      ᴀɴʏ ꜱʜɪᴘꜱ ᴄᴀɴ ɪɴᴛ !!
+                                            ɴᴏɴʙɪɴᴀʀʏ
+
+         ᴏᴛᴘ-ᴄʟᴏɴᴇꜱʜɪᴘ
+
+                                                                       ᴅɴɪ-ʙᴏᴜɴᴅᴀʀʏ ʙʀᴇᴀᴋɪɴɢ
+
+
+
+ʙɪʀᴛʜᴅᴀʏ-17/3/2005                
+
+                                                     ᴄ.ʜ ꜱ-ᴀꜰᴋ ꜱɪɢɴ ᴀᴛᴀ ᴏʀ ᴅᴇᴄᴏᴍʏᴛʀᴇᴇꜱ
+
+
+
+<img width="300" height="40" alt="blinkiesCafe-Yz (1)" src="https://github.com/user-attachments/assets/1ba3d68c-6664-4c1d-8abe-60a2d141bc65" />
+
+
+<img width="890" height="213" alt="lace-coquette" src="https://github.com/user-attachments/assets/30f66d64-7ace-4c73-9a0e-b9e2e6df8d40" />
 
  
